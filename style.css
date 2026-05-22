@@ -1,0 +1,202 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html{
+  font-size:16px;
+}
+
+body{
+  background:#000;
+  font-family:-apple-system,BlinkMacSystemFont,
+  "Segoe UI",Roboto,sans-serif;
+  overflow:hidden;
+}
+
+/* APP FULLSCREEN */
+.app{
+  width:100%;
+  height:100dvh;
+  background:#000;
+  display:flex;
+  flex-direction:column;
+
+  padding-top:env(safe-area-inset-top);
+  padding-bottom:env(safe-area-inset-bottom);
+}
+
+/* STATUS BAR */
+.status-bar{
+  height:44px;
+  padding:0 1rem;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  color:white;
+  font-size:.95rem;
+  font-weight:600;
+}
+
+.status-icons{
+  display:flex;
+  gap:.5rem;
+}
+
+/* HEADER */
+.header{
+  height:72px;
+  border-bottom:1px solid #1d1d1d;
+
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+
+  padding:0 .8rem;
+}
+
+.left-side{
+  display:flex;
+  align-items:center;
+  gap:.5rem;
+}
+
+.back-btn{
+  background:none;
+  border:none;
+  color:white;
+  font-size:1.8rem;
+}
+
+.profile{
+  display:flex;
+  align-items:center;
+  gap:.8rem;
+}
+
+.profile img{
+  width:48px;
+  height:48px;
+  border-radius:50%;
+  object-fit:cover;
+}
+
+.info h2{
+  color:white;
+  font-size:1rem;
+  font-weight:600;
+}
+
+.info p{
+  color:#a1a1a1;
+  font-size:.85rem;
+}
+
+.header-icons{
+  display:flex;
+  gap:1rem;
+  color:white;
+  font-size:1.4rem;
+}
+
+/* CHAT */
+.chat{
+  flex:1;
+  overflow-y:auto;
+  padding:1rem .8rem;
+
+  display:flex;
+  flex-direction:column;
+  gap:.5rem;
+
+  scroll-behavior:smooth;
+}
+
+/* MESSAGE */
+.message{
+  max-width:78%;
+  padding:.85rem 1rem;
+  border-radius:1.6rem;
+
+  color:white;
+  font-size:1rem;
+  line-height:1.45;
+
+  word-wrap:break-word;
+  animation:messageIn .35s ease;
+}
+
+.mine{
+  align-self:flex-end;
+  background:linear-gradient(
+    180deg,
+    #d946ef,
+    #7e22ce
+  );
+
+  border-bottom-right-radius:.45rem;
+}
+
+.hers{
+  align-self:flex-start;
+  background:#262626;
+  border-bottom-left-radius:.45rem;
+}
+
+.small{
+  width:fit-content;
+}
+
+/* INPUT */
+.input-container{
+  padding:.8rem;
+}
+
+.input-box{
+  background:#1d1d1d;
+  border-radius:2rem;
+
+  display:flex;
+  align-items:center;
+  gap:.7rem;
+
+  padding:.8rem 1rem;
+}
+
+.input-box input{
+  flex:1;
+  background:none;
+  border:none;
+  color:white;
+  outline:none;
+  font-size:1rem;
+}
+
+.input-box input::placeholder{
+  color:#9d9d9d;
+}
+
+@keyframes messageIn{
+  from{
+    opacity:0;
+    transform:translateY(10px);
+  }
+
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+/* TABLET */
+@media(min-width:768px){
+
+  .app{
+    max-width:430px;
+    margin:auto;
+    border-left:1px solid #181818;
+    border-right:1px solid #181818;
+  }
+}

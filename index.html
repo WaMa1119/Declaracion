@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1, viewport-fit=cover"
+  />
+  <title>Nuestro Inicio</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- STATUS BAR fake -->
+  <div class="status-bar">
+    <span>9:43</span>
+    <div class="status-icons">
+      <span>📶</span>
+      <span>📡</span>
+      <span>🔋 6%</span>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="header">
+
+    <div class="left-side">
+      <button class="back-btn">←</button>
+
+      <div class="profile">
+        <img src="profile.jpg" alt="perfil">
+
+        <div class="info">
+          <h2>pedli_pk8</h2>
+          <p>Activo(a) ahora</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="header-icons">
+      <span>📞</span>
+      <span>📹</span>
+    </div>
+
+  </header>
+
+  <!-- CHAT -->
+  <main class="chat" id="chat"></main>
+
+  <!-- INPUT -->
+  <footer class="input-container">
+    <div class="input-box">
+      <span>📷</span>
+      <input
+        type="text"
+        placeholder="Enviar mensaje..."
+        disabled
+      >
+      <span>🎤</span>
+      <span>🖼️</span>
+      <span>😊</span>
+    </div>
+  </footer>
+
+</div>
+
+<script src="script.js"></script>
+
+<audio id="bgMusic" loop>
+  <source src="musica.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+  document.addEventListener("click", () => {
+    const music = document.getElementById("bgMusic");
+    music.play();
+  }, { once: true });
+</script>
+
+</body>
+</html>
